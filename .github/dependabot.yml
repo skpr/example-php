@@ -1,10 +1,11 @@
 version: 2
+
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: weekly
-      day: wednesday
+      interval: "weekly"
+      day: "tuesday"
       time: "07:30"
       timezone: "Australia/Sydney"
     commit-message:
@@ -18,4 +19,3 @@ updates:
       github-actions-security-deps:
         applies-to: security-updates
         patterns: [ "*" ]
-
